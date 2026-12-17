@@ -1,0 +1,7 @@
+venv
+.git 
+db.sqlite3
+.env
+# Файл .dockerignore
+node_modules
+build 
