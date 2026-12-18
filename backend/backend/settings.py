@@ -125,3 +125,6 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CORS_ORIGIN_WHITELIST = [
     'http://localhost:3000'
 ]
+
+
+ALLOWED_HOSTS=[84.201.172.147, localhost,127.0.0.1, sdv.nomorepartiesspace.ru]
